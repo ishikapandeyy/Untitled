@@ -1,0 +1,283 @@
+ #main {
+  background-image: url("https://images.unsplash.com/photo-1591825495543-981fa4410313?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8");
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+}
+
+#cont {
+  position: relative;
+  top: 580px;
+}
+
+.carousel-item img {
+  height: 90vh;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 30%;
+}
+
+.carousel-caption h2 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+}
+
+#boxes {
+  height: 250px;
+  width: 1000px;
+  justify-content: space-evenly;
+  text-align: center;
+}
+
+#box1 {
+  height: 200px;
+  width: 300px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://images.unsplash.com/photo-1565967511849-76a60a516170?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c2luZ2Fwb3JlYW58ZW58MHx8MHx8fDA%3D");
+}
+#box2 {
+  height: 200px;
+  width: 300px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://images.unsplash.com/photo-1684214536008-5c64a0622143?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fG1hbGUlMjBtYWxkaXZlc3xlbnwwfHwwfHx8MA%3D%3D");
+}
+#box3 {
+  height: 200px;
+  width: 300px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8amFwYW4lMjB0cmF2ZWx8ZW58MHx8MHx8fDA%3D");
+}
+
+.layout,
+#sect,
+#boxes {
+  margin: auto;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 300px 150px 150px 300px;
+  grid-template-rows: repeat(3, 200px);
+  gap: 20px;
+  width: 1000px;
+  margin-top: 30px;
+  height: auto;
+}
+
+.left {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://images.unsplash.com/photo-1714726468777-c3fc73599bda?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aXJlbGFuZCUyMGNvYXN0fGVufDB8fDB8fHww");
+  grid-column: 1;
+  grid-row: 1/3;
+}
+
+.right {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://images.unsplash.com/photo-1535498730771-e735b998cd64?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGJlYXV0aWZ1bCUyMGNpdGllc3xlbnwwfHwwfHx8MA%3D%3D");
+  grid-column: 4;
+  grid-row: 1/3;
+}
+
+.box1 {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://traveltomorrow.com/wp-content/uploads/2021/05/henrique-ferreira-RKsLQoSnuTc-unsplash-scaled.jpg");
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.box2 {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbx9GTn4vkfoT0kgZxS0nclRxUiTq7QyZbU8nPHdG9zlTCX1WrDV3WTqy3&s=10");
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.box3 {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5Vi-0tCoBpTc0MVaYRb-3dNZZdQpDmFLm1X_T39ZZRmmjdHUXaH8L8onK&s=10");
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.box4 {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT45xzaiUsb0maJW709-1eRMDDTLrmpeaYWfnRRZTxHtw&s=10");
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.bottom-left {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aXJsYW5kYXxlbnwwfHwwfHx8MA%3D%3D");
+  grid-column: 1;
+  grid-row: 3;
+  height: 400px;
+  width: 300px;
+}
+
+.bottom-right {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://plus.unsplash.com/premium_photo-1661905195522-41da87e831d8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bmF0dXJlJTIwdmlsbGFnZXxlbnwwfHwwfHx8MA%3D%3D");
+  grid-column: 2/5;
+  grid-row: 3;
+  height: 400px;
+  width: 640px;
+}
+
+#sect{
+  height: 450px;
+  display: flex;
+  justify-content: space-evenly;
+  position: relative;
+  top: 250px;
+  left: -25px;
+  width: 1000px;
+}
+
+.cards {
+  width: 310px;
+  height: 380px;
+}
+
+.card {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("https://a0.muscache.com/im/pictures/hosting/Hosting-1225197854686850503/original/661c646c-8810-4404-9edd-a095e5038132.jpeg?im_w=1200");
+  width: 310px;
+  height: 200px;
+  position: relative;
+  top: -16px;
+  right: 16px;
+}
+
+.cards > p,
+.cards > h5,
+.cards > button {
+  margin-left: 10px;
+}
+
+.cards {
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 15px;
+}
+
+#imp{
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 30px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li a {
+  text-decoration: underline;
+  color: blue;
+}
+
+#last{
+  display: flex;
+  position: relative;
+  top: 30px;
+  justify-content: space-around;
+}
+
+footer{
+  height: 250px;
+  position: relative;
+  bottom: -300px;
+} 
+
+/* Tablet */
+@media screen and (max-width:992px){
+
+  .layout{
+    grid-template-columns:1fr 1fr;
+    width:95%;
+  }
+
+  .carousel-caption h2{
+    font-size:2rem;
+  }
+
+  #boxes,
+  #sect{
+    width:95%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  #boxes,
+  #sect {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: auto;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 95%;
+    margin: auto;
+    gap: 20px;
+  }
+
+  .left,
+  .right,
+  .box1,
+  .box2,
+  .box3,
+  .box4,
+  .bottom-left,
+  .bottom-right {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    height: 250px;
+  }
+
+  .cards {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  #imp,
+  #last {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  footer {
+    height: auto;
+  }
+}
